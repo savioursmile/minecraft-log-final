@@ -1,0 +1,411 @@
+{
+  "1477983542104555612": {
+    "PWB_": {
+      "kills": 2,
+      "deaths": 8,
+      "sessionHistory": [
+        {
+          "start": 1772896378557,
+          "end": 1772896561069,
+          "durationMs": 182512
+        },
+        {
+          "start": 1772906242075,
+          "end": 1772911319459,
+          "durationMs": 5077384
+        },
+        {
+          "start": 1772912038923,
+          "end": 1772914210335,
+          "durationMs": 2171412
+        },
+        {
+          "start": 1772914335134,
+          "end": 1772914923005,
+          "durationMs": 587871
+        },
+        {
+          "start": 1772915360635,
+          "end": 1772916906716,
+          "durationMs": 1546080
+        },
+        {
+          "start": 1772916919095,
+          "end": 1773350767031,
+          "durationMs": 433847935
+        }
+      ]
+    },
+    ".ajtj.": {
+      "kills": 0,
+      "deaths": 16,
+      "sessionHistory": [
+        {
+          "start": 1772887215141,
+          "end": 1772888638211,
+          "durationMs": 1423070
+        },
+        {
+          "start": 1772902920998,
+          "end": 1772910371934,
+          "durationMs": 7450935
+        },
+        {
+          "start": 1772910492257,
+          "end": 1772910930208,
+          "durationMs": 437950
+        },
+        {
+          "start": 1772911231867,
+          "end": 1772913104852,
+          "durationMs": 1872984
+        },
+        {
+          "start": 1772913112726,
+          "end": 1772913115602,
+          "durationMs": 2875
+        },
+        {
+          "start": 1772913117015,
+          "end": 1772913119301,
+          "durationMs": 2286
+        },
+        {
+          "start": 1772913122643,
+          "end": 1772914392205,
+          "durationMs": 1269561
+        },
+        {
+          "start": 1772914400962,
+          "end": 1772914435769,
+          "durationMs": 34806
+        },
+        {
+          "start": 1772926081168,
+          "end": 1772928505191,
+          "durationMs": 2424022
+        },
+        {
+          "start": 1773247301169,
+          "end": 1773255920766,
+          "durationMs": 8619597
+        },
+        {
+          "start": 1773255929920,
+          "end": 1773256945624,
+          "durationMs": 1015703
+        }
+      ]
+    },
+    "safwanBOT": {
+      "kills": 0,
+      "deaths": 13,
+      "sessionHistory": []
+    },
+    ".MachoPegasus267": {
+      "kills": 0,
+      "deaths": 2,
+      "sessionHistory": [
+        {
+          "start": 1772891295823,
+          "end": 1772891920304,
+          "durationMs": 624481
+        },
+        {
+          "start": 1772892140241,
+          "end": 1772892206173,
+          "durationMs": 65932
+        },
+        {
+          "start": 1772892777893,
+          "end": 1772894911948,
+          "durationMs": 2134054
+        },
+        {
+          "start": 1772896017716,
+          "end": 1772896050657,
+          "durationMs": 32941
+        },
+        {
+          "start": 1772896107099,
+          "end": 1772896313749,
+          "durationMs": 206650
+        },
+        {
+          "start": 1772896344762,
+          "end": 1772896369200,
+          "durationMs": 24438
+        },
+        {
+          "start": 1772896380243,
+          "end": 1772896561070,
+          "durationMs": 180826
+        },
+        {
+          "start": 1772896627600,
+          "end": 1772896824552,
+          "durationMs": 196952
+        },
+        {
+          "start": 1772896966772,
+          "end": 1772897004945,
+          "durationMs": 38173
+        },
+        {
+          "start": 1772897197660,
+          "end": 1772908566701,
+          "durationMs": 11369041
+        },
+        {
+          "start": 1772908595278,
+          "end": 1772910519800,
+          "durationMs": 1924522
+        }
+      ]
+    },
+    "ReplitBot": {
+      "kills": 0,
+      "deaths": 7,
+      "sessionHistory": [
+        {
+          "start": 1772887309597,
+          "end": 1772892023153,
+          "durationMs": 4713555
+        },
+        {
+          "start": 1772892034496,
+          "end": 1772896561383,
+          "durationMs": 4526887
+        },
+        {
+          "start": 1772902962184,
+          "end": 1772904762405,
+          "durationMs": 1800221
+        },
+        {
+          "start": 1772904773585,
+          "end": 1772906573741,
+          "durationMs": 1800155
+        },
+        {
+          "start": 1772906584987,
+          "end": 1772908385141,
+          "durationMs": 1800153
+        },
+        {
+          "start": 1772908396439,
+          "end": 1772910196547,
+          "durationMs": 1800107
+        },
+        {
+          "start": 1772912019241,
+          "end": 1772912768717,
+          "durationMs": 749476
+        }
+      ]
+    },
+    "Dv3n": {
+      "kills": 0,
+      "deaths": 7,
+      "sessionHistory": [
+        {
+          "start": 1772896221973,
+          "end": 1772896241758,
+          "durationMs": 19784
+        },
+        {
+          "start": 1772896357904,
+          "end": 1772896561068,
+          "durationMs": 203164
+        }
+      ]
+    },
+    "mewknight1": {
+      "kills": 1,
+      "deaths": 2,
+      "sessionHistory": [
+        {
+          "start": 1772896687436,
+          "end": 1772896689398,
+          "durationMs": 1961
+        },
+        {
+          "start": 1772911283617,
+          "end": 1772911342700,
+          "durationMs": 59083
+        },
+        {
+          "start": 1772913511948,
+          "end": 1772913522251,
+          "durationMs": 10303
+        },
+        {
+          "start": 1772915405970,
+          "end": 1772915426404,
+          "durationMs": 20433
+        },
+        {
+          "start": 1772917463164,
+          "end": 1772917680220,
+          "durationMs": 217056
+        },
+        {
+          "start": 1772917696354,
+          "end": 1772918128964,
+          "durationMs": 432610
+        },
+        {
+          "start": 1773246714169,
+          "end": 1773246856109,
+          "durationMs": 141940
+        },
+        {
+          "start": 1773246908324,
+          "end": 1773247611568,
+          "durationMs": 703244
+        },
+        {
+          "start": 1773247635169,
+          "end": 1773247674562,
+          "durationMs": 39392
+        },
+        {
+          "start": 1773247700675,
+          "end": 1773247754067,
+          "durationMs": 53392
+        },
+        {
+          "start": 1773247921736,
+          "end": 1773248105832,
+          "durationMs": 184096
+        },
+        {
+          "start": 1773248106365,
+          "end": 1773257162263,
+          "durationMs": 9055898
+        },
+        {
+          "start": 1773350718252,
+          "end": 1773350783778,
+          "durationMs": 65526
+        }
+      ]
+    },
+    "Biryani911": {
+      "kills": 5,
+      "deaths": 11,
+      "sessionHistory": [
+        {
+          "start": 1772896701841,
+          "end": 1772906537343,
+          "durationMs": 9835502
+        },
+        {
+          "start": 1772906539778,
+          "end": 1772906909598,
+          "durationMs": 369820
+        },
+        {
+          "start": 1772907123802,
+          "end": 1772907493160,
+          "durationMs": 369358
+        },
+        {
+          "start": 1772907565655,
+          "end": 1772910542447,
+          "durationMs": 2976792
+        },
+        {
+          "start": 1772910684995,
+          "end": 1772912009996,
+          "durationMs": 1325000
+        },
+        {
+          "start": 1772912019061,
+          "end": 1772915247448,
+          "durationMs": 3228387
+        }
+      ]
+    },
+    "safwanbottest1": {
+      "kills": 0,
+      "deaths": 3,
+      "sessionHistory": [
+        {
+          "start": 1772902911437,
+          "end": 1772911509297,
+          "durationMs": 8597860
+        },
+        {
+          "start": 1772911723452,
+          "end": 1772915101648,
+          "durationMs": 3378196
+        }
+      ]
+    },
+    "Intoxicator_99": {
+      "kills": 1,
+      "deaths": 8,
+      "sessionHistory": [
+        {
+          "start": 1773247549823,
+          "end": 1773253314960,
+          "durationMs": 5765136
+        }
+      ]
+    },
+    "Limonitee": {
+      "kills": 0,
+      "deaths": 0,
+      "sessionHistory": [
+        {
+          "start": 1772906109641,
+          "end": 1772906160595,
+          "durationMs": 50954
+        },
+        {
+          "start": 1772918078304,
+          "end": 1772918473584,
+          "durationMs": 395280
+        },
+        {
+          "start": 1772918716150,
+          "end": 1772919108063,
+          "durationMs": 391912
+        },
+        {
+          "start": 1772926614613,
+          "end": 1772926868356,
+          "durationMs": 253743
+        }
+      ]
+    },
+    ".SadTortoise5524": {
+      "kills": 0,
+      "deaths": 3,
+      "sessionHistory": [
+        {
+          "start": 1773247388444,
+          "end": 1773253245218,
+          "durationMs": 5856774
+        }
+      ]
+    },
+    "Getrob1": {
+      "kills": 0,
+      "deaths": 1,
+      "sessionHistory": [
+        {
+          "start": 1773249752685,
+          "end": 1773257208747,
+          "durationMs": 7456061
+        }
+      ]
+    },
+    "SAFWANBOT": {
+      "kills": 0,
+      "deaths": 2,
+      "sessionHistory": []
+    }
+  }
+}

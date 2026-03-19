@@ -1,0 +1,10 @@
+{
+  "1477983542104555612": {
+    "levelUpChannelId": "1479803160955457618",
+    "errorLogChannelId": "1479803271580225679",
+    "advancementLogChannelId": "1479587813920870551",
+    "chatLogChannelId": "1479587886616543383",
+    "joinLeaveChannelId": "1479587869353050203",
+    "killLogChannelId": "1479587835173539860"
+  }
+}

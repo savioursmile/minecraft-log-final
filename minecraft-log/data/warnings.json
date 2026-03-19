@@ -1,0 +1,58 @@
+{
+  "1467838455559225344": [
+    {
+      "type": "mute",
+      "reason": "1",
+      "duration": "1m",
+      "moderator": "1079098369085030541",
+      "timestamp": "2026-03-07T10:10:58.905Z"
+    },
+    {
+      "type": "mute",
+      "reason": "test",
+      "duration": "1m",
+      "moderator": "1079098369085030541",
+      "timestamp": "2026-03-07T10:38:59.341Z"
+    },
+    {
+      "type": "mute",
+      "reason": "test",
+      "duration": "1m",
+      "moderator": "1079098369085030541",
+      "timestamp": "2026-03-07T11:03:44.199Z"
+    },
+    {
+      "type": "mute",
+      "reason": "test",
+      "duration": "1m",
+      "moderator": "1079098369085030541",
+      "timestamp": "2026-03-07T16:54:54.877Z"
+    },
+    {
+      "type": "warn",
+      "reason": "1",
+      "moderator": "1079098369085030541",
+      "timestamp": "2026-03-07T16:59:10.091Z"
+    }
+  ],
+  "1264501976247439463": [
+    {
+      "type": "mute",
+      "reason": "1",
+      "duration": "1m",
+      "moderator": "1079098369085030541",
+      "timestamp": "2026-03-07T10:11:57.060Z"
+    }
+  ],
+  "850058728039251980": [
+    {
+      "type": "mute",
+      "reason": "shut the fuck up nigger boi",
+      "duration": "2m",
+      "moderator": "1079098369085030541",
+      "timestamp": "2026-03-14T17:09:02.239Z"
+    }
+  ],
+  "1079098369085030541": [],
+  "1050832961706151956": []
+}

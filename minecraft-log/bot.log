@@ -1,0 +1,80 @@
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[CMD] Loaded: /ai-toggle
+[CMD] Loaded: /blackjack
+[CMD] Loaded: /coinflip
+[CMD] Loaded: /daily
+[CMD] Loaded: /richlist
+[CMD] Loaded: /rob
+[CMD] Loaded: /shop
+[CMD] Loaded: /slots
+[CMD] Loaded: /wallet
+[CMD] Loaded: /help
+[CMD] Loaded: /achievements
+[CMD] Loaded: /daily
+[CMD] Loaded: /level_check
+[CMD] Loaded: /level_leaderboard
+[CMD] Loaded: /level_reset
+[CMD] Loaded: /level_info
+[CMD] Loaded: /levelrole
+[CMD] Loaded: /rank
+[CMD] Loaded: /leaderboard
+[CMD] Loaded: /end_mcbot
+[CMD] Loaded: /online
+[CMD] Loaded: /playtime
+[CMD] Loaded: /recipe
+[CMD] Loaded: /serverinfo
+[CMD] Loaded: /session
+[CMD] Loaded: /start_mcbot
+[CMD] Loaded: /stats
+[CMD] Loaded: /whois
+[CMD] Loaded: /ban
+[CMD] Loaded: /kick
+[CMD] Loaded: /mute
+[CMD] Loaded: /note
+[CMD] Loaded: /purge
+[CMD] Loaded: /slowmode
+[CMD] Loaded: /history
+[CMD] Loaded: /unban
+[CMD] Loaded: /unkick
+[CMD] Loaded: /unmute
+[CMD] Loaded: /unwarn
+[CMD] Loaded: /warn
+[CMD] Loaded: /warnings
+[CMD] Loaded: /music-pause
+[CMD] Loaded: /music-play
+[CMD] Loaded: /music-status
+[CMD] Loaded: /music-stop
+[CMD] Loaded: /music-unpause
+[CMD] Loaded: /nowplaying
+[CMD] Loaded: /pause
+[CMD] Loaded: /play
+[CMD] Loaded: /queue
+[CMD] Loaded: /resume
+[CMD] Loaded: /skip
+[CMD] Loaded: /stop
+[CMD] Loaded: /8ball
+[CMD] Loaded: /poll
+[CMD] Loaded: /quote
+[CMD] Loaded: /remind
+[CMD] Loaded: /setup
+[CMD] Loaded: /user_assign
+[CMD] Loaded: /vote
+[CMD] Registering slash commands…
+(node:329) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[HTTP] Shell on port 3000 — auth via GitHub OAuth
+(node:329) Warning: YoutubeExtractor uses scraping-based streaming libraries which is known to be unstable at times.
+An alternative is to use discord-player-youtubei https://npm.im/discord-player-youtubei
+View this GitHub issue for more information: https://github.com/Androz2091/discord-player/issues/1922
+[CMD] Slash commands registered.
+[DC] Logged in as minecraft#8324
+[MC] Resuming MC bot (was running before shutdown)…
+[MC] Connecting to pwb_1_server-Oo6k.aternos.me:63534 as SAFWANBOT…
+[HTTP] Dashboard running — no auth required.
+[MC] Bot kicked: multiplayer.disconnect.unverified_username
+[MC] Bot disconnected: multiplayer.disconnect.unverified_username
+[MC] Reconnecting in 5s…
+[MC] Connecting to pwb_1_server-Oo6k.aternos.me:63534 as SAFWANBOT…
+[MC] Bot kicked: multiplayer.disconnect.unverified_username
+[MC] Bot disconnected: multiplayer.disconnect.unverified_username
+[MC] Reconnecting in 10s…
